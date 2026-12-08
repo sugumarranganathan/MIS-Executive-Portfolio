@@ -53,6 +53,16 @@ Key field:
 ## 9. Project Outcome
 Successfully developed an Excel-based Student Attendance MIS dashboard using Pivot Tables and Doughnut Chart visualization.
 
+## 10. Project Structure
+
+Student-Attendance-MIS/
+│
+├── README.md
+├── Student_Attendance_MIS_Dashboard.png
+│
+└── data/
+    └── student_attendance.xlsx
+
 ---
 
 **Project Category:** MIS & Data Analysis  
