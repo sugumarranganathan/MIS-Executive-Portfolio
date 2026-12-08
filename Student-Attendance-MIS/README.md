@@ -65,6 +65,14 @@ Student-Attendance-MIS/
 
 ---
 
+Student-Attendance-MIS/
+│
+├── README.md
+├── Student_Attendance_MIS_Dashboard.png
+│
+└── data/
+    └── student_attendance.xlsx
+
 **Project Category:** MIS & Data Analysis  
 **Tool:** Microsoft Excel  
 **Created by:** Sugumar Ranganathan
