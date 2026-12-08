@@ -1,7 +1,3 @@
-## Student Attendance MIS Dashboard
-
-![Student Attendance MIS Dashboard](Student_Attendance_MIS_Dashboard.png)# Student Attendance MIS Dashboard
-
 ## 1. Project Overview
 This project demonstrates a Student Attendance Management Information System (MIS) developed using Microsoft Excel.
 
