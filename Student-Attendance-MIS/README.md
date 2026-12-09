@@ -138,6 +138,33 @@ Student-Attendance-MIS/
     └── student_attendance.xlsx
 ```
 
+## 📊 Dashboard Report
+
+### Student Attendance MIS Dashboard
+
+This project analyses attendance records of 100 fictional students using Microsoft Excel.
+
+**Dashboard Preview**
+
+![Student Attendance Dashboard](Student_Attendance_MIS_Dashboard.png)
+
+**Download / View PDF Report**
+
+[View Student Attendance Dashboard PDF](Student%20Attendance%20Dashboard%20Preview.pdf)
+
+### Key Skills Demonstrated
+- Microsoft Excel
+- Data Cleaning and Analysis
+- Pivot Tables and Pivot Charts
+- KPI Dashboard Development
+- Attendance Reporting
+- Data Visualization
+
+### Project Deliverables
+1. Excel Attendance MIS Workbook
+2. Dashboard Preview (PNG)
+3. Dashboard Report (PDF)
+
 ## 11. Author
 
 **Sugumar Ranganathan**
