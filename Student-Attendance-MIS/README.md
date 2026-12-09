@@ -105,8 +105,6 @@ The Excel dashboard provides a visual summary of student attendance and performa
 
 ### Dashboard Preview
 
-![Student Attendance MIS Dashboard](Student_Attendance_MIS_Dashboard.png)
-
 ![Student Attendance Dashboard](Student_Attendance_Dashboard.png)
 
 ### PDF Dashboard Report
