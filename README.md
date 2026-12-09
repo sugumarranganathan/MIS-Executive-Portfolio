@@ -1,168 +1,113 @@
-# Student Attendance MIS Dashboard
+# 📊 MIS Executive Portfolio
 
-## 1. Project Overview
+**Practical MIS Projects | Excel | Data Analysis | Business Reporting | Dashboard Development**
 
-The **Student Attendance Management Information System (MIS)** is an Excel-based reporting project designed to monitor student attendance, identify absenteeism, analyse attendance performance and generate useful reports for school management.
+Welcome to my MIS Executive Portfolio!
 
-This project demonstrates practical skills in Microsoft Excel, data management, data analysis, dashboard development and MIS reporting.
+This repository showcases practical MIS and Business Analysis projects developed using Microsoft Excel, data analysis, reporting techniques, and dashboard visualization.
 
-## 2. Business Objectives
-
-- Maintain student attendance records.
-- Calculate student attendance percentages.
-- Identify students with low attendance.
-- Monitor class-wise attendance performance.
-- Analyse student absenteeism.
-- Generate reports to support management decisions.
-
-## 3. Dataset Description
-
-**File:** `student_attendance.xlsx`
-
-**Dataset Size:** 100 fictional student records.
-
-| Field | Description |
-|---|---|
-| Student ID | Unique student identification |
-| Student Name | Student name |
-| Class | Class from 6 to 12 |
-| Section | Section A, B or C |
-| Working Days | Total working days |
-| Present Days | Days attended |
-| Absent Days | Days absent |
-| Leave Days | Approved leave days |
-| Attendance % | Attendance percentage |
-| Attendance Status | Attendance performance category |
-
-## 4. Excel Skills Demonstrated
-
-- Sorting and Filtering
-- SUM and COUNT Functions
-- IF and IFERROR Functions
-- Attendance Percentage Calculation
-- Conditional Formatting
-- Data Cleaning and Formatting
-- Pivot Tables
-- Pivot Charts
-- KPI Dashboard Development
-- MIS Reporting
-
-## 5. Attendance Calculations
-
-### Attendance Percentage
-
-```excel
-=IFERROR(F2/E2*100,0)
-```
-
-### Attendance Status
-
-```excel
-=IF(I2>=90,"Excellent",IF(I2>=75,"Good",IF(I2>=60,"Warning","Critical")))
-```
-
-### Attendance Classification
-
-| Attendance Percentage | Status |
-|---|---|
-| 90% and above | Excellent |
-| 75%–89.99% | Good |
-| 60%–74.99% | Warning |
-| Below 60% | Critical |
-
-## 6. MIS Reports Developed
-
-1. Student Attendance Report
-2. Class-wise Average Attendance Report
-3. Student Absenteeism Report
-4. Top 10 Students – Highest Absenteeism
-5. Low Attendance Analysis (Below 75%)
-6. Attendance Distribution Analysis
-7. Student Attendance Dashboard
-
-## 7. Attendance Dashboard
-
-The Excel dashboard provides a visual summary of student attendance and performance.
-
-### Key Performance Indicators (KPIs)
-
-- Total Students
-- Average Attendance
-- Critical Students
-- Good Students
-- Warning Students
-- Total Present Days
-- Total Absent Days
-
-### Dashboard Charts
-
-- Student Attendance Percentage
-- Present Days vs Absent Days
-- Attendance Distribution (Doughnut Chart)
-- Class-wise Average Attendance
-- Top 10 Students – Highest Absenteeism
-- Average Attendance by Student Category
-
-### Dashboard Preview
-
-![Student Attendance MIS Dashboard](Student_Attendance_MIS_Dashboard.png)
-
-### PDF Dashboard Report
-
-[View / Download Student Attendance Dashboard PDF](Student%20Attendance%20Dashboard%20Preview.pdf)
-
-## 8. Tools and Technologies
-
-- Microsoft Excel
-- Pivot Tables and Pivot Charts
-- Excel Formulas
-- GitHub
-- Data Analysis
-- MIS Reporting
-
-## 9. Business Value
-
-This MIS project helps school management:
-
-- Monitor student attendance performance.
-- Identify students requiring special attention.
-- Track class-wise attendance trends.
-- Analyse absenteeism patterns.
-- Make informed administrative decisions using data.
-
-## 10. Project Structure
-
-```text
-Student-Attendance-MIS/
-│
-├── data/
-│   └── student_attendance.xlsx
-│
-├── Student_Attendance_MIS_Dashboard.png
-│
-├── Student Attendance Dashboard Preview.pdf
-│
-└── README.md
-```
-
-## 11. Project Deliverables
-
-1. Excel Attendance MIS Workbook
-2. Interactive Attendance Dashboard
-3. Dashboard Preview Image (PNG)
-4. PDF Dashboard Report
-5. Student Attendance Analysis
-
-## 12. About the Author
-
-**Sugumar Ranganathan**
-
-MBA | Business Analyst | MIS & Data Analysis
-
-GitHub: https://github.com/sugumarranganathan/
-
-Portfolio: https://sugumarranganathan.github.io/sugumar-ai-portfolio/
+My objective is to demonstrate how raw business data can be transformed into meaningful reports and actionable insights that support management decision-making.
 
 ---
 
-*This project uses 100 fictional student records for educational, portfolio and interview demonstration purposes. No real student personal information is used.*
+## 👨‍💻 About Me
+
+**Sugumar Ranganathan, MBA**
+
+MIS Executive | Business Analyst | Data Analyst | AI Enthusiast
+
+- MBA – Business Administration
+- Master Program in Applied AI, Generative AI & Data Science
+- 19 Years of Business Experience in Customer Handling and Data Forecasting
+- Practical experience in Excel reporting, business analysis, and data management.
+
+---
+
+## 🛠️ Technical Skills
+
+| Category | Skills |
+|---|---|
+| Spreadsheet | Microsoft Excel, Google Sheets |
+| Excel Analysis | Pivot Tables, Pivot Charts, Sorting, Filtering |
+| Excel Functions | IF, IFERROR, SUM, COUNT, AVERAGE |
+| Data Analysis | Data Cleaning, Data Validation, KPI Analysis |
+| Visualization | Charts, Graphs, Interactive Dashboards |
+| Reporting | MIS Reports, Management Reports, Performance Reports |
+| Programming | Python, Pandas, NumPy, Matplotlib |
+| Database | SQL |
+
+---
+
+## 📁 MIS Projects
+
+### 1. Student Attendance MIS Dashboard
+
+**Tools:** Microsoft Excel | Pivot Tables | Pivot Charts | Data Analysis
+
+**Project Objective:**
+
+Develop an Excel-based Student Attendance Management Information System to monitor student attendance, identify absenteeism, and support school management decisions.
+
+**Key Features:**
+- 100 fictional student records.
+- Student attendance percentage calculation.
+- Present and absent days analysis.
+- Class-wise average attendance.
+- Top 10 students by attendance.
+- Top 10 students by absenteeism.
+- Critical, Warning, and Good student classification.
+- Interactive Excel dashboard.
+- PDF management report.
+
+**Project Deliverables:**
+- Excel MIS Workbook
+- Dashboard Preview (PNG)
+- Dashboard Report (PDF)
+- Project Documentation
+
+📂 **[Explore Student Attendance MIS Project](Student-Attendance-MIS/)**
+
+📊 **[View Dashboard Preview](Student-Attendance-MIS/Student_Attendance_MIS_Dashboard.png)**
+
+📄 **[View PDF Dashboard Report](Student-Attendance-MIS/Student%20Attendance%20Dashboard%20Preview.pdf)**
+
+---
+
+## 🚀 Upcoming MIS Projects
+
+The following projects are planned for this portfolio:
+
+| No. | Project | Tools |
+|---|---|---|
+| 1 | Student Attendance MIS | Excel |
+| 2 | Employee Attendance & Payroll MIS | Excel |
+| 3 | Sales Performance MIS Dashboard | Excel |
+| 4 | Inventory Management MIS | Excel |
+| 5 | Customer Analysis & Reporting | Excel, Python |
+| 6 | Business Performance Dashboard | Excel, Power BI |
+| 7 | Monthly MIS Reporting System | Excel |
+
+---
+
+## 🎯 Portfolio Objectives
+
+- Demonstrate practical MIS Executive skills.
+- Showcase Excel-based reporting and dashboards.
+- Develop business analysis capabilities.
+- Convert raw datasets into useful management information.
+- Build practical projects for real-world business scenarios.
+
+---
+
+## 📬 Contact & Professional Profiles
+
+**Sugumar Ranganathan, MBA**
+
+- GitHub: https://github.com/sugumarranganathan
+- LinkedIn: https://www.linkedin.com/in/sugumar-ranganathan/
+- Portfolio: https://sugumarranganathan.github.io/sugumar-ai-portfolio/
+- Email: contact.sugumarai@gmail.com
+
+---
+
+*This portfolio is continuously updated with practical MIS, Excel, Data Analysis, and Business Reporting projects. All demonstration datasets use fictional information.*
