@@ -103,10 +103,6 @@ The Excel dashboard provides a visual summary of student attendance and performa
 - Top 10 Students – Highest Absenteeism
 - Average Attendance by Student Category
 
-### Dashboard Preview
-
-![Student Attendance Dashboard](Student_Attendance_Dashboard.png)
-
 ### PDF Dashboard Report
 
 [View / Download Student Attendance Dashboard PDF](Student%20Attendance%20Dashboard%20Preview.pdf)
