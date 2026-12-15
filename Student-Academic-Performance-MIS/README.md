@@ -1,26 +1,16 @@
-# Student Academic Performance MIS
+## Project 1: Student Academic Performance MIS
 
-## Project Overview
-An Excel-based Management Information System (MIS) project designed to analyse student academic performance, examination results, subject-wise marks, grades and class-wise performance.
+**Objective:** Analyse student academic performance using Excel Pivot Tables and interactive charts.
 
-## Project Objectives
-- Analyse student academic performance.
-- Calculate total marks and average percentages.
-- Identify top-performing students.
-- Monitor subject-wise and class-wise performance.
-- Identify students who need academic support.
-- Create management dashboards and reports.
+**Key Features:**
+- Student grade distribution analysis.
+- Student performance tracking.
+- Excel Pivot Table reports.
+- Doughnut chart visualization.
+- Grade-wise student count analysis.
 
-## Tools Used
-- Microsoft Excel
-- Excel Formulas
-- Pivot Tables
-- Pivot Charts
-- Data Analysis
-- Interactive Dashboard
+**Tools Used:** Microsoft Excel, Pivot Tables, Charts and Data Analysis.
 
-## Dataset
-100 fictional student records from Classes 6 to 12.
+**Sample Dataset:** 135 students.
 
-## Project Status
-In Progress
+**Business Value:** Helps educational institutions understand grade distribution and identify academic performance trends.
